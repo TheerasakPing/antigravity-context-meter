@@ -1,0 +1,18 @@
+{
+  "context-meter-chat-svg": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node scripts/context_meter_hook.mjs pre-invocation",
+        "timeout": 10
+      }
+    ],
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "node scripts/context_meter_hook.mjs post-invocation",
+        "timeout": 10
+      }
+    ]
+  }
+}
